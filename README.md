@@ -10,7 +10,7 @@ Companion editorial site: **[Priviy](https://www.priviy.com/)** — independent 
 - [Zero-knowledge providers](#zero-knowledge-providers)
 - [Self-host alternatives](#self-host-alternatives)
 - [Encryption layers (any provider)](#encryption-layers-any-provider)
-- [Jurisdiction & legal analysis](#jurisdiction--legal-analysis)
+- [Jurisdiction & legal analysis](#jurisdiction--legal-analysis) 
 - [Audits & transparency reports](#audits--transparency-reports)
 - [File-sharing tools](#file-sharing-tools)
 - [Password & secrets in the cloud](#password--secrets-in-the-cloud)
